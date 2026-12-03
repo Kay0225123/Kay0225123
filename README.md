@@ -15,8 +15,7 @@
 
 I'm an applied mathematics student interested in quantitative finance,
 high-performance computing and low-level programming. I like building
-numerical libraries and data structures from scratch to understand how
-they work.
+things from scratch to understand how they work.
 
 ## Projects
 
