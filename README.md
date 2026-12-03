@@ -32,7 +32,7 @@ they work.
 
 ## Focus areas
 
-`Numerical computing` · `Low-level`, `High Performance Computing`, `Numerical methods for finance`
+`Numerical computing` · `Low-level Programming`, `High Performance Computing`, `Numerical methods for finance`
 
 ## Contact
 
