@@ -34,4 +34,4 @@ they work.
 
 ## Contact
 
-[LinkedIn](YOUR-LINKEDIN-URL) · [Email](mailto:YOUR-EMAIL)
+[LinkedIn](https://www.linkedin.com/in/caio-brun-de-oliveira-061084294/) · [Email](mailto:caiobrundeoliveira@gmail.com)
