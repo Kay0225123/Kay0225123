@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Caio </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Applied+Mathematics+Student;Quantitative+Finance+%7C+HPC+%7C+Low-level+Programming;Building+numerical+libraries+from+scratch" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Applied+Mathematics &Scientific Computing+Student;Quantitative+Finance+%7C+HPC+%7C+Low-level+Programming;Building+numerical+libraries+from+scratch" alt="Typing animation" />
 </p>
 
 <p align="center">
