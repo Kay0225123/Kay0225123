@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there!
+
+I'm an applied mathematics student interested in quantitative finance,
+high-performance computing and low-level programming. I like building numerical libraries and data
+structures from scratch to understand how they work.
 
 <!--
 **Kay0225123/Kay0225123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
