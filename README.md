@@ -1,20 +1,37 @@
-## Hi there!
+<h1 align="center">Hi, I'm Caio </h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Applied+Mathematics+Student;Quantitative+Finance+%7C+HPC+%7C+Low-level+Programming;Building+numerical+libraries+from+scratch" alt="Typing animation" />
+</p>
+
+<p align="center">
+  <a href="YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" />
+</p>
 
 I'm an applied mathematics student interested in quantitative finance,
-high-performance computing and low-level programming. I like building numerical libraries and data
-structures from scratch to understand how they work.
+high-performance computing and low-level programming. I like building
+numerical libraries and data structures from scratch to understand how
+they work.
 
-<!--
-**Kay0225123/Kay0225123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+- **[Sparse-Polynomials](https://github.com/Kay0225123/Sparse-Polynomials)**: polynomial arithmetic using a sparse representation in C++
+- **matnn** *(in progress)*: matrix library with optimized multiplication, plus a neural network built on top of it, in C
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- Optimizing matrix multiplication (cache blocking, SIMD, OpenMP)
+- Studying numerical linear algebra and backpropagation
+
+## Focus areas
+
+`Numerical computing` · `Data structures` · `Performance optimization` · `Quantitative finance`
+
+## Contact
+
+[LinkedIn](YOUR-LINKEDIN-URL) · [Email](mailto:YOUR-EMAIL)
