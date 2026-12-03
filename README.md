@@ -20,8 +20,10 @@ they work.
 
 ## Projects
 
-- **[Sparse-Polynomials](https://github.com/Kay0225123/Sparse-Polynomials)**: polynomial arithmetic using a sparse representation in C++
-- **matnn** *(in progress)*: matrix library with optimized multiplication, plus a neural network built on top of it, in C
+- **[Sparse-Polynomials](https://github.com/Kay0225123/Sparse-Polynomials)**: polynomial arithmetic using a sparse representation in C
+- **matnn** : Matrix library build for the use of a neural network.
+- **Orderbook**: limit order book and matching engine in C++ with price-time priority.
+- **Options-pricing**: numerical methods library for options pricing in C++
 
 ## Currently
 
@@ -30,7 +32,7 @@ they work.
 
 ## Focus areas
 
-`Numerical computing` · `Data structures` · `Performance optimization` · `Quantitative finance`
+`Numerical computing` · `Low-level`, `High Performance Computing`, `Numerical methods for finance`
 
 ## Contact
 
