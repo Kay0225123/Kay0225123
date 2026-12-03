@@ -13,6 +13,12 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" />
 </p>
 
+<h2>Languages</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kay0225123&layout=compact&langs_count=6&theme=dark&hide_border=true" alt="Top languages" />
+</p>
+
 I'm an applied mathematics student interested in quantitative finance,
 high-performance computing and low-level programming. I like building
 things from scratch to understand how they work.
