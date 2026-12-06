@@ -24,10 +24,6 @@ things from scratch to understand how they work.
 - **Orderbook**: limit order book and matching engine in C++ with price-time priority.
 - **Options-pricing**: numerical methods library for options pricing in C++
 
-## Currently
-
-- Optimizing matrix multiplication (cache blocking, SIMD, OpenMP)
-- Studying numerical linear algebra and backpropagation
 
 ## Focus areas
 
