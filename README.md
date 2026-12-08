@@ -17,7 +17,7 @@ I'm an applied mathematics student interested in quantitative finance,
 high-performance computing and low-level programming. I like building
 things from scratch to understand how they work.
 
-## Projects
+## Cool projects
 
 - **[Sparse-Polynomials](https://github.com/Kay0225123/Sparse-Polynomials)**: polynomial arithmetic using a sparse representation in C
 - **[matnn](https://github.com/Kay0225123/nnmatrix)**: Matrix library built for the use of a neural network.
